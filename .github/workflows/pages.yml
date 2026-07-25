@@ -37,7 +37,7 @@ jobs:
         run: |
           go build -trimpath -ldflags "-s -w" -o web/lig.wasm ./web/wasm
           cp "$(go env GOROOT)/lib/wasm/wasm_exec.js" web/js/wasm_exec.js
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
         with:
           enablement: true
       - uses: actions/upload-pages-artifact@v4
